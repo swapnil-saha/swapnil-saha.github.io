@@ -7,7 +7,11 @@ tags: research
 categories: blog
 ---
 
-Here are some blog posts I personally enjoyed reading. Part of the reason for collecting them here is to remind myself of their advice from time to time, as I have a tendency to forget quickly :)
+I like to know how other people, preferably smarter than me, act in hard situations. It helps me identify my own gaps, and perhaps correct them and guide myself in that direction. With that motivation, I read other people's blogs, listen to podcasts, and so on. Here are some of the ones that left an impression on me.
+
+Of course, much of what I have learned comes from informal conversations with my co-workers, friends, collaborators, professors, and teachers. Unfortunately, I could not add those here.
+
+Part of the reason for collecting these here is also to remind myself of their advice from time to time, as I have a tendency to forget quickly :)
 
 ## Advice on the PhD
 
