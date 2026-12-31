@@ -34,7 +34,7 @@ ninja.data = [{
         
           title: "Useful Blog Posts",
         
-        description: "A short summary of this blog post",
+        description: "Blog posts I enjoyed reading and want to come back to, starting with advice on doing a PhD.",
         section: "Posts",
         handler: () => {
           
