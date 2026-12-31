@@ -56,11 +56,6 @@ pagination:
   </div>
   {% endif %}
 
-<!-- Subpages of the writing page -->
-<p class="text-center mt-3">
-  <a href="{{ '/blog/beautiful-words/' | relative_url }}"><i class="fa-solid fa-feather fa-sm"></i> beautiful words</a>
-</p>
-
 {% assign featured_posts = site.posts | where: "featured", "true" %}
 {% if featured_posts.size > 0 %}
 <br>
@@ -112,6 +107,24 @@ pagination:
       {% assign postlist = paginator.posts %}
     {% else %}
       {% assign postlist = site.posts %}
+    {% endif %}
+
+    <!-- Pages with "show_in_writing: true" are listed first, on page 1 only -->
+    {% if paginator.page == nil or paginator.page == 1 %}
+      {% assign subpages = site.pages | where: "show_in_writing", true %}
+      {% for subpage in subpages %}
+      {% assign read_time = subpage.content | number_of_words | divided_by: 180 | plus: 1 %}
+    <li>
+      <h3>
+        <a class="post-title" href="{{ subpage.url | relative_url }}">{{ subpage.title }}</a>
+      </h3>
+      <p>{{ subpage.description }}</p>
+      <p class="post-meta">
+        {{ read_time }} min read &nbsp; &middot; &nbsp;
+        {{ subpage.date | date: '%B %d, %Y' }}
+      </p>
+    </li>
+      {% endfor %}
     {% endif %}
 
     {% for post in postlist %}
