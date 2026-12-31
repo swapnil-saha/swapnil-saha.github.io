@@ -56,6 +56,11 @@ pagination:
   </div>
   {% endif %}
 
+<!-- Subpages of the writing page -->
+<p class="text-center mt-3">
+  <a href="{{ '/blog/beautiful-words/' | relative_url }}"><i class="fa-solid fa-feather fa-sm"></i> beautiful words</a>
+</p>
+
 {% assign featured_posts = site.posts | where: "featured", "true" %}
 {% if featured_posts.size > 0 %}
 <br>
